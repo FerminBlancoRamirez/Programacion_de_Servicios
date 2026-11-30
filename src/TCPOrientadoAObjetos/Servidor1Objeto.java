@@ -18,7 +18,7 @@ public class Servidor1Objeto {
 
         ArrayList<Persona> lista = (ArrayList<Persona>) inObjeto.readObject();
         for (Persona p : lista) {
-            System.out.println("Recibido: " + p);
+            System.out.println("Recibido: " );
             p.setEdad(p.getEdad() + 10);
             p.setNombre(p.getNombre().toUpperCase());
         }
