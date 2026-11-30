@@ -34,6 +34,6 @@ public class Persona implements Serializable {
     public void setEdad(int edad) {
         this.edad = edad;
     }
-
+     
 
 }
