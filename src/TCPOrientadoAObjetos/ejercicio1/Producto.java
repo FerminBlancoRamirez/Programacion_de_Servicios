@@ -17,6 +17,10 @@ public class Producto implements Serializable {
         this.unidades = unidades;
     }
 
+    public Producto(String nombre) {
+        this(nombre, inventarPrecio(), inventarUnidades());
+    }
+
     public Producto() {
         this.nombre = inventarNombre();
         this.precio = inventarPrecio();
@@ -34,6 +38,10 @@ public class Producto implements Serializable {
         double max = PRODUCTOS.length - 1;
         int indice = (int) (min + Math.random() * (max - min));
         return PRODUCTOS[indice];
+    }
+
+    public static String[] getProductosDisponibles() {
+        return PRODUCTOS.clone();
     }
 
     public static int inventarUnidades() {
